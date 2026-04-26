@@ -1,0 +1,16 @@
+@echo off
+
+color 0a
+:top
+echo Accessing secure server...
+ping localhost -n 2 >nul
+echo Downloading files...
+echo Bypassing security protocols...
+ping localhost -n 3 >nul
+echo Injecting malware...
+ping localhost -n 4 >nul
+echo Operation complete. Disconnecting...
+ping localhost -n 2 >nul
+echo Access Granted.
+pause
+goto top
